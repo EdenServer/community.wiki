@@ -1,1 +1,1 @@
-- [] Setup Hardware
+- [x] Setup Hardware
