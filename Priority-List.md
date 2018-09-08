@@ -11,6 +11,7 @@
 - [ ] Remove drops and titles from NMs/content that are under-powered
 - [ ] Create Installer
 - [ ] Audit vendor sell/buy prices
+- [ ] Fix ENM issues
 
 ### Post-Takeover
 - [ ] Add persistence to certain NMs
