@@ -1,2 +1,2 @@
 - [x] Config DSP
-- [-] Setup Hardware
+- [o] Setup Hardware
