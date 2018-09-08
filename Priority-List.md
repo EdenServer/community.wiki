@@ -1,17 +1,22 @@
+### MVP
 - [x] Config DSP
 - [ ] Setup Hardware
 - [ ] Add windows to kings
 - [ ] Balance sky
 - [ ] Audit drop rates for highly coveted items
 - [ ] Fix TP
+- [ ] Integrate website
+- [ ] Integrate forums
 - [ ] Temporary fish for fishing and elemental ores
+- [ ] Remove drops and titles from NMs/content that are under-powered
+- [ ] Create Installer
 - [ ] Audit vendor sell/buy prices
+
+### Post-Takeover
 - [ ] Add persistence to certain NMs
 - [ ] Audit spawn conditions of NMs
 - [ ] Adjust Dynamis
 - [ ] Adjust Phomiuna Aqueducts
-- [ ] Integrate website
-- [ ] Integrate forums
 - [ ] Adjust mob levels in original, RoZ and CoP areas
 - [ ] Reimplement various BCNMs (1x per orb type per area currently)
 - [ ] Garrison
