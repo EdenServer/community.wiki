@@ -4,7 +4,7 @@
 - [ ] Add windows to kings
 - [ ] Balance sky
 - [ ] Audit drop rates for highly coveted items
-- [ ] Fix TP
+- [x] Fix TP
 - [ ] Integrate website
 - [ ] Integrate forums
 - [ ] Temporary fish for fishing and elemental ores
