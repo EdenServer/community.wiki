@@ -1,7 +1,7 @@
 ### MVP
 - [x] Config DSP
 - [ ] Setup Hardware
-- [ ] Add windows to kings
+- [x] Add windows to kings
 - [ ] Balance sky
 - [ ] Audit drop rates for highly coveted items
 - [x] Fix TP
