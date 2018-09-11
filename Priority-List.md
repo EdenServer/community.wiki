@@ -3,6 +3,7 @@
 - [ ] Setup Hardware
 - [x] Add windows to kings
 - [ ] Balance sky
+- [x] Revert mass RMT changes to OW nms
 - [ ] Audit drop rates for highly coveted items
 - [x] Fix TP
 - [ ] Integrate website
