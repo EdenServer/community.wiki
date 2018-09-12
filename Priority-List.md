@@ -11,8 +11,9 @@
 - [ ] Temporary fish for fishing and elemental ores
 - [ ] Remove drops and titles from NMs/content that are under-powered
 - [ ] Create Installer
-- [ ] Audit vendor sell/buy prices
+- [x] Audit vendor sell/buy prices
 - [ ] Fix ENM issues
+- [ ] Auto HP workaround
 
 ### Post-Takeover
 - [ ] Add persistence to certain NMs
