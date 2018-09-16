@@ -15,6 +15,7 @@
 - [ ] Fix ENM issues
 - [ ] Auto HP workaround
 - [ ] Implement temporary drop pools for kings
+- [ ] set 99+ mob camps back to old levels
 
 ### Post-Takeover
 - [ ] Add persistence to certain NMs
