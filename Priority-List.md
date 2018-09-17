@@ -28,3 +28,4 @@
 - [ ] Fishing
 - [ ] Chocobo Digging
 - [ ] Gardening
+- [ ] drop groups
