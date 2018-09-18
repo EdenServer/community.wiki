@@ -4,8 +4,8 @@
 * Temporary fish for fishing and elemental ores
 * Remove drops and titles from NMs/content that are under-powered or disable from server
 * Create Installer
-* remove quest to aht urghan
-* remove dynamis access
+- [x] remove quest to aht urghan
+- [x] remove dynamis access
 * remove bcnm access except for balanced ones
 * remove access to phoemenia acqueducts
 * remove HNMs / NMs that aren't balanced
