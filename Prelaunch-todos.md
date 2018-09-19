@@ -8,7 +8,6 @@
 - [ ] remove bcnm access except for balanced ones
 - [x] remove access to phoemenia acqueducts
 - [x] remove HNMs / NMs that aren't balanced
-- [ ] make list of items of unimplemented items gained at kupo
 
 ### Wiggo
 - [ ] Under Observation
