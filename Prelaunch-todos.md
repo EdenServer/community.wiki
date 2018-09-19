@@ -1,6 +1,9 @@
 ### Godmode
 - [ ] Integrate website
 - [ ] Integrate forums
+- [ ] Custom level sync adjustment
+- [ ] Promy levels, density, MR difficulty, true detecting
+- [ ] Beastmen pets / low hp mob exp adjustment
 - [x] Temporary fish for fishing
 - [ ] Create Installer
 - [x] remove quest to aht urghan
