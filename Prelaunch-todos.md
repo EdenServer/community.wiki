@@ -1,7 +1,7 @@
 ### Godmode
 - [ ] Integrate website
 - [ ] Integrate forums
-- [x] Temporary fish for fishing and elemental ores
+- [x] Temporary fish for fishing
 - [ ] Create Installer
 - [x] remove quest to aht urghan
 - [x] remove dynamis access
@@ -14,6 +14,7 @@
 - [ ] Up in Arms
 - [ ] Sheep in Antilion's Clothing
 - [ ] Brothers
+- [ ] elemental ores (chocobo digging)
 
 ### Wiggo / JMC
 - [ ] Auto HP workaround
