@@ -28,7 +28,5 @@
 
 ### JMC / Godmode
 - [ ] Balance sky
-
-### JMC / Tectal
 - [ ] set 99+ mob camps back to old levels
 - [ ] Audit drop rates for highly coveted items
