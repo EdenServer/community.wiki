@@ -4,7 +4,7 @@
 - [x] Custom level sync adjustment
 - [ ] Promy levels, density, MR difficulty, true detecting
 - [x] Beastmen pets / low hp mob exp adjustment
-- [ ] Add logs and fix errors in current ones
+- [ ] Add logs
 - [x] Temporary fish for fishing
 - [ ] Create Installer
 - [x] remove quest to aht urghan
@@ -19,6 +19,9 @@
 - [ ] Sheep in Antilion's Clothing
 - [ ] Brothers
 - [ ] elemental ores (chocobo digging)
+
+### JMC
+- [ ] fix zone error in gm audit log
 
 ### Wiggo / JMC
 - [ ] Auto HP workaround
