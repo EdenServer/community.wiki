@@ -17,7 +17,7 @@
 - [ ] Under Observation
 - [ ] Up in Arms
 - [ ] Sheep in Antilion's Clothing
-- [ ] Brothers
+- [x] Brothers
 - [ ] elemental ores (chocobo digging)
 
 ### JMC
