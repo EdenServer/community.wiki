@@ -21,7 +21,7 @@
 - [ ] elemental ores (chocobo digging)
 
 ### JMC
-- [ ] fix zone error in gm audit log
+- [x] fix zone error in gm audit log
 
 ### Wiggo / JMC
 - [ ] Auto HP workaround
