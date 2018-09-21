@@ -1,6 +1,6 @@
 ### Godmode
-- [ ] Integrate website
-- [ ] Integrate forums
+- [x] Integrate website
+- [x] Integrate forums
 - [x] Custom level sync adjustment
 - [ ] Promy levels, density, MR difficulty, true detecting
 - [x] Beastmen pets / low hp mob exp adjustment
