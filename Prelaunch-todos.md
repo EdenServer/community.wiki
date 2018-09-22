@@ -4,7 +4,7 @@
 - [x] Custom level sync adjustment
 - [ ] Promy levels, density, MR difficulty, true detecting
 - [x] Beastmen pets / low hp mob exp adjustment
-- [ ] Add logs
+- [x] Add logs
 - [x] Temporary fish for fishing
 - [ ] Create Installer
 - [x] remove quest to aht urghan
