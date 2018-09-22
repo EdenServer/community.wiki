@@ -2,7 +2,7 @@
 - [x] Integrate website
 - [x] Integrate forums
 - [x] Custom level sync adjustment
-- [ ] Promy levels, density, MR difficulty, true detecting
+- [ ] Promy levels, R difficulty, true detecting
 - [x] Beastmen pets / low hp mob exp adjustment
 - [x] Add logs
 - [x] Temporary fish for fishing
@@ -30,3 +30,6 @@
 - [ ] Balance sky
 - [ ] set 99+ mob camps back to old levels
 - [ ] Audit drop rates for highly coveted items
+
+### Tectal
+- [ ] Promy mob density
