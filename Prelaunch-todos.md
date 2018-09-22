@@ -1,4 +1,5 @@
 ### Godmode
+- [ ] Make opening day post about expectations, rules, et cetera
 - [x] Integrate website
 - [x] Integrate forums
 - [x] Custom level sync adjustment
