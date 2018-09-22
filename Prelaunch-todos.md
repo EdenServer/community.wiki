@@ -2,7 +2,7 @@
 - [x] Integrate website
 - [x] Integrate forums
 - [x] Custom level sync adjustment
-- [ ] Promy levels, R difficulty, true detecting
+- [ ] Promy levels, MR difficulty, true detecting
 - [x] Beastmen pets / low hp mob exp adjustment
 - [x] Add logs
 - [x] Temporary fish for fishing
