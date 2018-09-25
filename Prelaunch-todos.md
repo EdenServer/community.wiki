@@ -13,22 +13,29 @@
 - [ ] remove bcnm access except for balanced ones
 - [x] remove access to phoemenia acqueducts
 - [x] remove HNMs / NMs that aren't balanced
+- [ ] regain on gods
+- [ ] 2hr functional on gods
+- [ ] kirin
+- [ ] disable divine might
+- [ ] job/family traits gods
+- [ ] immunities gods
+- [ ] test wsnm
 
 ### Wiggo
 - [ ] Under Observation
 - [ ] Up in Arms
 - [ ] Sheep in Antilion's Clothing
 - [x] Brothers
-- [ ] elemental ores (chocobo digging)
+- [x] elemental ores (chocobo digging)
 
 ### JMC
 - [x] fix zone error in gm audit log
 
 ### Wiggo / JMC
-- [ ] Auto HP workaround
+- [x] Auto HP workaround
 
 ### JMC / Godmode
-- [ ] Balance sky
+- [x] Balance sky
 - [ ] set 99+ mob camps back to old levels
 - [ ] Audit drop rates for highly coveted items
 
