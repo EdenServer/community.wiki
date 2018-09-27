@@ -3,7 +3,7 @@
 - [x] Make post about expectations, rules, et cetera
 - [ ] Create Installer
 - [ ] remove bcnm access except for balanced ones
-- [ ] drop audits for nm and battlefield
+- [ ] drop logs for nm and battlefield
 - [ ] bootloader modified
 - [ ] Under Observation
 - [ ] Up in Arms
