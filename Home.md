@@ -5,7 +5,7 @@
 - [ ] remove bcnm access except for balanced ones
 - [ ] drop logs for nm and battlefield
 - [ ] bootloader modified
-- [ ] Under Observation
+- [x] Under Observation
 - [ ] Up in Arms
 - [ ] Sheep in Antilion's Clothing
 - [x] set 99+ mob camps back to old levels
