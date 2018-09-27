@@ -9,7 +9,7 @@
 - [ ] Up in Arms
 - [ ] Sheep in Antilion's Clothing
 - [x] set 99+ mob camps back to old levels
-- [ ] Audit drop rates for highly coveted items
+- [ ] Audit drop rate and pop rate for tk and kc
 - [ ] test wsnm
 - [ ] Promy mob density
 - [x] Integrate website
