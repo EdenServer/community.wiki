@@ -6,7 +6,7 @@
 - [ ] Under Observation
 - [ ] Up in Arms
 - [ ] Sheep in Antilion's Clothing
-- [c] set 99+ mob camps back to old levels
+- [x] set 99+ mob camps back to old levels
 - [ ] Audit drop rates for highly coveted items
 - [ ] test wsnm
 - [ ] Promy mob density
