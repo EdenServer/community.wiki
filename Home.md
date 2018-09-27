@@ -1,6 +1,6 @@
 ### Development Tasks
 
-- [ ] Make opening day post about expectations, rules, et cetera
+- [x] Make post about expectations, rules, et cetera
 - [ ] Create Installer
 - [ ] remove bcnm access except for balanced ones
 - [ ] Under Observation
