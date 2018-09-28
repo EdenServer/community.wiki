@@ -33,3 +33,14 @@
 - [x] fix zone error in gm audit log
 - [x] Auto HP fix
 - [x] Balance sky
+- [ ] Add persistence to certain NMs
+- [ ] Audit spawn conditions of NMs
+- [ ] Adjust Dynamis
+- [ ] Adjust Phomiuna Aqueducts
+- [ ] Adjust mob levels in original, RoZ and CoP areas
+- [ ] Reimplement various BCNMs (1x per orb type per area currently until bcnmcrap merged into master)
+- [ ] Garrison
+- [ ] Fishing
+- [ ] Chocobo Digging
+- [ ] Gardening
+- [x] drop groups
