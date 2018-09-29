@@ -6,7 +6,7 @@
 - [ ] drop logs for nm and battlefield
 - [ ] bootloader modified
 - [x] Under Observation
-- [ ] Up in Arms
+- [x] Up in Arms
 - [ ] Sheep in Antilion's Clothing
 - [x] set 99+ mob camps back to old levels
 - [ ] Audit drop rate and pop rate for tk and kc
@@ -41,6 +41,6 @@
 - [ ] Reimplement various BCNMs (1x per orb type per area currently until bcnmcrap merged into master)
 - [ ] Garrison
 - [ ] Fishing
-- [ ] Chocobo Digging
+- [x] Chocobo Digging
 - [ ] Gardening
 - [x] drop groups
