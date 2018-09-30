@@ -5,7 +5,7 @@
 - [ ] Create Installer
 - [x] parade forget 2hr
 - [x] exp rings once per conquest
-- [ ] remove bcnm access except for balanced ones
+- [x] remove bcnm access except for balanced ones
 - [ ] drop logs for nm and battlefield
 - [ ] bootloader modified
 - [x] Under Observation
