@@ -12,9 +12,9 @@
 - [x] Up in Arms
 - [ ] Sheep in Antilion's Clothing
 - [x] set 99+ mob camps back to old levels
-- [ ] Audit drop rate and pop rate for tk and kc
-- [ ] test wsnm
-- [ ] Promy mob density
+- [x] Audit drop rate and pop rate for tk and kc
+- [x] test wsnm
+- [x] Promy mob density
 - [x] Integrate website
 - [x] Integrate forums
 - [x] Custom level sync adjustment
