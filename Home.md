@@ -1,7 +1,7 @@
 ### Development Tasks
 
 - [x] Make post about expectations, rules, et cetera
-- [ ] ka windows
+- [x] ka windows
 - [ ] Create Installer
 - [x] parade forget 2hr
 - [x] exp rings once per conquest
