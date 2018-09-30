@@ -2,6 +2,8 @@
 
 - [x] Make post about expectations, rules, et cetera
 - [ ] Create Installer
+- [ ] parade forget 2hr
+- [ ] exp rings once per conquest
 - [ ] remove bcnm access except for balanced ones
 - [ ] drop logs for nm and battlefield
 - [ ] bootloader modified
