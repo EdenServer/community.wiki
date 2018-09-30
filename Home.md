@@ -4,7 +4,7 @@
 - [ ] ka windows
 - [ ] Create Installer
 - [x] parade forget 2hr
-- [ ] exp rings once per conquest
+- [x] exp rings once per conquest
 - [ ] remove bcnm access except for balanced ones
 - [ ] drop logs for nm and battlefield
 - [ ] bootloader modified
