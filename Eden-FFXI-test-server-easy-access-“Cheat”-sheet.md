@@ -1,11 +1,3 @@
-
-
-
-
-
-
-
-
 _Many thanks to Steam & Lilswitche for the original guide._
 
 # Table of contents
@@ -63,21 +55,20 @@ _When logging on for the first time here are some helpful commands to get you st
 | Debug mode (lets you enter any battlefield fight without prerequisites | `!debugmode` | This is useful for testing BCNM/KSNM/ISNM/Quest/Mission fights at different battlefield entrances without having to have the required quest/mission progress or item like cloud evoker, BCNM orbs, etc. |
 
 ### 3. Adding Items/Key Items
-Adding any item:
-!additem NAME_OF_ITEM qty
-Or
-!additem ###### qty
-You can either type the name of the item in all caps with an underscore in between each word or you can enter the item’s ID number. Follow the name or ID with the quantity if the item is stackable, entering a quantity for something not stackable will result in an error. Examples:
-!additem SHIHEI 99 will give you 99 Shihei
-!additem PEACOCK_CHARM will give you a peacock charm
-+1s are represented by HQ, i.e. BEHEMOTH_RING_HQ
+<ins>Adding any item:</ins><br/>
+!additem NAME_OF_ITEM qty <br/>
+Or <br/>
+!additem ###### qty <br/>
+You can either type the name of the item in all caps with an underscore in between each word or you can enter the item’s ID number. Follow the name or ID with the quantity if the item is stackable, entering a quantity for something not stackable will result in an error. Examples: <br/>
+!additem SHIHEI 99 will give you 99 Shihei <br/>
+!additem PEACOCK_CHARM will give you a peacock charm <br/>
++1s are represented by HQ, i.e. BEHEMOTH_RING_HQ <br/>
 NOTE: for some items the name of the item in your inventory will not suffice. Example:
-!additem ECHO_DROPS 12 will not work. You need to hover over the item and type the entire thing out:
-!additem FLASK_OF_ECHO_DROPS 12 is what you would need to type.
+!additem ECHO_DROPS 12 will not work. You need to hover over the item and type the entire thing out: <br/>
+!additem FLASK_OF_ECHO_DROPS 12 is what you would need to type. <br/>
 For any item you are having issues adding by typing it’s name, simply look up the item on FFXIAH.com and the web address will have the ID number. For echo drops the ID is 4151 so !additem 4151
 
-
-Adding key items:
+<ins> Adding key items:</ins><br/>
 !addkeyitem FULL_NAME_OF_KEY_ITEM
 Self explanatory. You’ll use this for a bunch of things, like quests/missions/giving yourself all the items to enter dreamlands/northlands dynamis, etc.
 
@@ -89,10 +80,11 @@ Or
 A full list of all key items in FFXI can be found here with their properly spelled name and ID number:
 http://wiki.dspt.info/index.php/Key_Item_IDs
 
-Adding temp items:
+<ins>Adding temp items:</ins><br/>
 !addtempitem FULL_NAME_OF_TEMP_ITEM qty
 Or
 !addtempitem ###### qty
+
 ### 4. Adding Currencies
 Gil:
 !setgil ######## (or !additem 65535 value)
