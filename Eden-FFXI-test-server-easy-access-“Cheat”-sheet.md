@@ -1,3 +1,11 @@
+
+
+
+
+
+
+
+
 _Many thanks to Steam & Lilswitche for the original guide._
 
 # Table of contents
@@ -272,7 +280,7 @@ Note: Due to a weird bug, zone to a completely separate zone before doing the !r
 
 The following is a list of all Dynamis zones and their respective zone ID:
 
-
+![unnamed (3)](https://user-images.githubusercontent.com/6099499/232180475-e7a0f3b7-488a-4371-b26f-5b43589d31d5.png)
 
 
 
@@ -287,7 +295,7 @@ Entering the assault of your choice, quick and easy:
 Entering this will put you directly in front of the Runic Seal in the appropriate zone. It will also ready you for the assault so all you need to do is click the Runic Seal.
 The following is a list of all the assaults (available and not available), their ID number and zone, all in order. 
 
-
+![unnamed (2)](https://user-images.githubusercontent.com/6099499/232180473-ebcae92d-3dd7-4594-89ea-f4a23d5fe49a.png)
 
 
 
@@ -300,6 +308,8 @@ Note: The ## is the percent for some mods, or an amount or other.
 For example: !setmod DOUBLE_ATTACK 100 will set base double attack to 100% 
 !setmod DOUBLE_ATTACK 50 will be 50%
 
+![unnamed (5)](https://user-images.githubusercontent.com/6099499/232180477-c24a1436-e5a1-43ea-8604-c0a04ca1bf8f.png)
+
 !setmod REGAIN 1500 will give 1500 TP per tick, !setmod REGAIN -1500 will take away 1500 TP per tick.
 (You must target yourself or a mob, the command will affect whatever your target is)
 
@@ -307,6 +317,7 @@ For example: !setmod DOUBLE_ATTACK 100 will set base double attack to 100%
 
 Maybe you don't have !godmode on but are sick of getting petrified, you could target yourself and do !setmod EARTHRES 1000 to give yourself 1000 earth resistance.
 
+![unnamed (4)](https://user-images.githubusercontent.com/6099499/232180476-0754213c-bb09-4e95-b64f-212ee1fd441e.png)
 
 Perhaps you’re trying to accurately simulate buffed DPS but dont want to create extra characters on the test server to bring out to buff yourself/haste yourself. You could do !setmod ATT ### to simulate a chaos roll, !setmod HASTE_MAGIC 35 to simulate marches+hastes. The possibilities are numerous.
 
@@ -317,6 +328,9 @@ Or
 !getmod ID
 Using !getmod will show you the exact strength of a mod. Maybe you think that a mob’s double attack is too high? Multiple sources cite 10% DA but it seems much higher than that on the test server? !getmod 288 and you will give an exact number. Maybe a paralyze is too strong but wiki says that it should be very weak? !getmod 257 on yourself and it will show you how strong it is
 .
+
+![unnamed (1)](https://user-images.githubusercontent.com/6099499/232180472-7af41522-9369-43df-8de8-01a0f5b91bbf.png)
+
 This shows a paralyze strength of 70%.
 
 Giving yourself or removing a buff/status:
