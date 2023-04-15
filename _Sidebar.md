@@ -1,3 +1,3 @@
 - [Era accurate mob names](https://github.com/EdenServer/community/wiki/Era-accurate-mob-names)
 - [Submitting a bug](https://github.com/EdenServer/community/wiki/Submitting-a-bug-report)
-- [Offical test server](https://github.com/EdenServer/community/wiki/Official-test-server-testing)
+- [Offical test server guidelines](https://github.com/EdenServer/community/wiki/Official-test-server-testing)
