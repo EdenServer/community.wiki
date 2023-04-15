@@ -404,6 +404,8 @@ http://wiki.dspt.info/index.php/Spell_IDs
 
 You need to find the “physical address/mac address”
 
+![unnamed](https://user-images.githubusercontent.com/6099499/232180787-b85f41e0-7471-40da-b149-3773f056ee16.png)
+
 There are multiple “physical address” on the screen so find the correct one.
 This information will be used to grant you access to the test server on the PC/laptop with the respective address
 
