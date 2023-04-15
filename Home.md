@@ -1,1 +1,1 @@
-Welcome to the community wiki!
+This wiki is a work in progress. Please disregard it’s contents for now.
