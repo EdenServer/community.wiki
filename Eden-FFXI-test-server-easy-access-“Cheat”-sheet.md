@@ -62,25 +62,6 @@ _When logging on for the first time here are some helpful commands to get you st
 | Move through walls | `!wallhack` | This will remove collision with ALL obstacles/terrain. Enter command a second time to disable |
 | Debug mode (lets you enter any battlefield fight without prerequisites | `!debugmode` | This is useful for testing BCNM/KSNM/ISNM/Quest/Mission fights at different battlefield entrances without having to have the required quest/mission progress or item like cloud evoker, BCNM orbs, etc. |
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### 3. Adding Items/Key Items
 Adding any item:
 !additem NAME_OF_ITEM qty
@@ -192,9 +173,13 @@ You can also type in the area ID instead of the name.
 !addquest 2 ONION_RINGS
 
 Here is a list of the mission and quest area IDs, respectively.
-	       Mission                          
+**Mission**
 
-             Quest
+![image](https://user-images.githubusercontent.com/6099499/232181350-6895c0e2-a123-4980-bd1e-b4b1b8839ec2.png)
+
+**Quest**
+
+![image](https://user-images.githubusercontent.com/6099499/232181355-947da2c4-bf1e-40d1-a229-3ff92e8066f0.png)
 
 The following is a link to ALL mission and quest IDs
 http://wiki.dspt.info/index.php/Log_IDs
