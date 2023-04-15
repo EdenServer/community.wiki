@@ -1,1 +1,1 @@
-This wiki is a work in progress. Please disregard it’s contents for now.
+Welcome to the Eden Server community wiki! This wiki is a work in progress. Please disregard it’s contents for now.
