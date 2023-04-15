@@ -33,7 +33,7 @@ _When logging on for the first time here are some helpful commands to get you st
 | To add ALL maps: | `!addallmaps` | |
 | To get max inventory, add wardrobes, add all spells and skills: | `!playtest yourcharname RDM` | Enter the job of your choice with the 3 letter abbreviation, this will also fill your inventory with a predetermined set of gear for that job, useful for quickly swapping to any job you have not already added gear for. |
 
-2: The Basics
+### 2. The Basics
 Make yourself a GM:
 !togglegm
 What this command does is removes all player/npc collision (you can run through players/npc/mobs), it also makes it so you do not get aggro
@@ -129,7 +129,7 @@ This is useful for testing BCNM/KSNM/ISNM/Quest/Mission fights at different batt
 
 
 
-3: Adding Items/Key Items
+### 3. Adding Items/Key Items
 Adding any item:
 !additem NAME_OF_ITEM qty
 Or
@@ -160,7 +160,7 @@ Adding temp items:
 !addtempitem FULL_NAME_OF_TEMP_ITEM qty
 Or
 !addtempitem ###### qty
-4: Adding Currencies
+### 4. Adding Currencies
 Gil:
 !setgil ######## (or !additem 65535 value)
 If using !setgil, you will not get a system message about the added gil but it will show in your equipment screen
@@ -197,7 +197,7 @@ therion_ichor
 Ballista_point
 
 
-5: Notorious Monsters
+### 5. Notorious Monsters
 Finding the ID of the NM you want to pop:
 !search name
 As stated in “The Basics” this is not case sensitive nor does it need to be the full name. YOU MUST BE IN THE SAME ZONE AS THE NM YOU ARE USING !search ON.
@@ -222,7 +222,7 @@ If for some reason you want to despawn the mob (avoiding quest counters, faster 
 
 
 
-6: Quests, Missions and Nation Rank
+### 6. Quests, Missions and Nation Rank
 Setting your nation rank:
 !setrank yourplayername NATION ranknumber
 An example: !setrank Cheatmeal WINDURST 10
@@ -280,7 +280,7 @@ Remember: The mid quest/mission testing instructions will be posted on the ticke
 
 
 
-7: Crafting
+### 7. Crafting
 Setting your desired crafting levels:
 !setskill CRAFT level
 An example: !setskill LEATHERCRAFT 70
@@ -311,7 +311,7 @@ Note: Since you can set your skill to any number you want, you can ignore having
 
 
 
-8: Dynamis
+### 8. Dynamis
 Getting started:
 !additem TIMELESS_HOURGLASS
 !zone [Auto translate the zone with the dynamis]
@@ -337,7 +337,7 @@ The following is a list of all Dynamis zones and their respective zone ID:
 
 
 
-9: Assault
+### 9. Assault
 Entering the assault of your choice, quick and easy:
 !assault #
 Entering this will put you directly in front of the Runic Seal in the appropriate zone. It will also ready you for the assault so all you need to do is click the Runic Seal.
@@ -347,7 +347,7 @@ The following is a list of all the assaults (available and not available), their
 
 
 
-10: Setting or checking mods/Adding buffs
+### 10. Setting or checking mods/Adding buffs
 Setting a mod on yourself or a mob:
 !setmod MOD_NAME ##
 Or
@@ -406,7 +406,7 @@ http://wiki.dspt.info/index.php/Status_Effect_IDs
 
 
 
-11: Forcing mobs to use a specific skill/magic
+### 11. Forcing mobs to use a specific skill/magic
 Forcing a mob to use a specific TP move:
 !mobskill ### (!mobskill 395 would be jet stream, for example)
 Allows you to force a mob to use a specific skill. This is useful to test a skill itself, like when you want to confirm damage or shadow absorption. Skill numbers are available here 
