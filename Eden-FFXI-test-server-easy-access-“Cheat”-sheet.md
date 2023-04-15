@@ -26,89 +26,34 @@ _When logging on for the first time here are some helpful commands to get you st
 
 | Utility | Command | Notes |
 |-- |-- |-- |
-| To get ALL spells: | `!addallspells` | |
-| To cap ALL skills (magic/combat): | `!capallskills` | |
-| To add ALL automaton attachments: | `!addallattachments` | |
-| To add merits: | `!setmerits 30` | |
-| To add ALL maps: | `!addallmaps` | |
-| To get max inventory, add wardrobes, add all spells and skills: | `!playtest yourcharname RDM` | Enter the job of your choice with the 3 letter abbreviation, this will also fill your inventory with a predetermined set of gear for that job, useful for quickly swapping to any job you have not already added gear for. |
+| To get ALL spells | `!addallspells` | |
+| To cap ALL skills (magic/combat) | `!capallskills` | |
+| To add ALL automaton attachments | `!addallattachments` | |
+| To add merits | `!setmerits 30` | |
+| To add ALL maps | `!addallmaps` | |
+| To get max inventory, add wardrobes, add all spells and skills | `!playtest yourcharname RDM` | Enter the job of your choice with the 3 letter abbreviation, this will also fill your inventory with a predetermined set of gear for that job, useful for quickly swapping to any job you have not already added gear for. |
 
 ### 2. The Basics
-Make yourself a GM:
-!togglegm
-What this command does is removes all player/npc collision (you can run through players/npc/mobs), it also makes it so you do not get aggro
-
-Quickly move to any zone:
-!zone (auto translate name for zone)
-
-If you want to travel to specific coordinates in current zone:
-!pos x y z
-
-Change your movement speed:
-!speed ## (Enter a number between 40-255, 40 is normal Eden movement speed, 255 is the max speed possible)
-
-Change your job/subjob:
-Main job:
-!changejob JOB ### (JOB is the 3 letter abbreviation, the ## is the level you want)
-Sub job:
-!changesjob JOB ### (JOB is the 3 letter abbreviation, the ## is the level you want)
-Example: “!changejob SAM 75” and then “!changesjob WAR 37” would make you 75SAM/37WAR
-
-To instantly kill a mob:
-!kill
-Note: If used before engaging, you will not receive any exp/loot
-
-Make yourself/a mob immortal:
-!immortal (If targeting a mob, the mob will become immortal, useful if you want to test something but not kill the mob)
-
-Godmode:
-!godmode (Type a second time to remove)
-This command gives you the following permanent buffs:
--Massive HP/MP/TP regen
--Chainspell
--Hundred fists
--Massive MAB, attack, evasion, defense and magic defense
--Massive resistance to all damage/spells/debuffs
--A few other buffs
-
-If you want !godmode but want to deal and take normal damage use the following command:
-!regen
-This will give you hp/mp/tp regen, chainspell, hundred fists, but the damage you do/damage you take/your resistance to debuffs  are not buffed.
-
-To find the ID of an NM or NPC:
-!search name
-The name is not case sensitive and doesn't need to be fully typed in, for example you could type !search cerb to find the ID for Cerberus, however typing out the full name will reduce the results shown after you enter the command.
-You must be in the same zone as the NPC/NM you’re using !search on.
-
-To instantly travel to any player or NPC/MOB ID:
-!gotoid #######
-!goto “Player name”
-
-To reset ALL abilities:
-!reset
-This will instantly reset all current cooldowns
-
-To give yourself or a mob TP/HP/MP:
-!tp 3000 / !hp 1000 / !mp 1000 (or any number you want WHILE TARGETING YOURSELF)
-!tp target 3000 / !hp target 5000 / !mp target 5000 (For giving a monster TP or reducing or raising its HP/MP, you must type the actual word “target” while targeting the mob)
-
-
-To get a TARGETED NPC/Mobs ID#:
-!getid
-Useful if you happen to find a bugged mob or anything like that so it can be easily identified
-
-Checking a mob’s stats:
-!statcheck while targeting it
-Used to see ALL of the mob’s stats, HP/MP, current TP, acc/att/def/mdef, attributes, magic resistances. This is useful for many things, one of which is checking the mob’s job/subjob. Jobs will be represented with a number, to know which number is which job simply look at the status > jobs and start at the top going left to right then down, WAR is 1, PUP is 18.
-Disclaimer: Using !statcheck should not be used for personal benefit, it is strictly to be used for appropriate testing related purposes.
-
-Move through walls:
-!wallhack
-This will remove collision with ALL obstacles/terrain. Enter command a second time to disable
-
-Debug mode (lets you enter any battlefield fight without prerequisites:
-!debugmode
-This is useful for testing BCNM/KSNM/ISNM/Quest/Mission fights at different battlefield entrances without having to have the required quest/mission progress or item like cloud evoker, BCNM orbs, etc.
+| Utility | Command | Notes |
+|-- |-- |-- |
+| Make yourself a GM | `!togglegm` | What this command does is removes all player/npc collision (you can run through players/npc/mobs), it also makes it so you do not get aggro |
+| Quickly move to any zone | `!zone` (auto translate name for zone) | |
+| If you want to travel to specific coordinates in current zone | `!pos x y z` | |
+| Change your movement speed | `!speed` ## | (Enter a number between 40-255, 40 is normal Eden movement speed, 255 is the max speed possible) |
+| Change your job/subjob | Main job: `!changejob JOB ###`<br />Sub job: `!changesjob JOB ###` | (JOB is the 3 letter abbreviation, the ## is the level you want) Example: `!changejob SAM 75` and then `!changesjob WAR 37` would make you 75SAM/37WAR |
+| To instantly kill a mob| `!kill` | Note: If used before engaging, you will not receive any exp/loot |
+| Make yourself/a mob immortal | `!immortal` | (If targeting a mob, the mob will become immortal, useful if you want to test something but not kill the mob) |
+| Godmode | `!godmode` | (Type a second time to remove)<br />This command gives you the following permanent buffs:<br />-Massive HP/MP/TP regen<br />-Chainspell<br />-Hundred fists<br />-Massive MAB, attack, evasion, defense and magic defense<br />-Massive resistance to all damage/spells/debuffs<br />-A few other buffs<br /> |
+| If you want `!godmode` but want to deal and take normal damage | `!regen` | This will give you hp/mp/tp regen, chainspell, hundred fists, but the damage you do/damage you take/your resistance to debuffs  are not buffed. |
+| To find the ID of an NM or NPC | `!search name` | The name is not case sensitive and doesn't need to be fully typed in, for example you could type !search cerb to find the ID for Cerberus, however typing out the full name will reduce the results shown after you enter the command. You must be in the same zone as the NPC/NM you’re using !search on.
+| To instantly travel to any player or NPC/MOB ID | `!gotoid #######`<br />!goto “Player name” | |
+| To reset ALL abilities | `!reset` | This will instantly reset all current cooldowns |
+| To give yourself or a mob TP/HP/MP | `!tp 3000`, `!hp 1000`, `!mp 1000` | (or any number you want WHILE TARGETING YOURSELF)
+!tp target 3000 / !hp target 5000 / !mp target 5000 (For giving a monster TP or reducing or raising its HP/MP, you must type the actual word “target” while targeting the mob) |
+| To get a TARGETED NPC/Mobs ID# | `!getid` | Useful if you happen to find a bugged mob or anything like that so it can be easily identified |
+| Checking a mob’s stats | `!statcheck` while targeting it | Used to see ALL of the mob’s stats, HP/MP, current TP, acc/att/def/mdef, attributes, magic resistances. This is useful for many things, one of which is checking the mob’s job/subjob. Jobs will be represented with a number, to know which number is which job simply look at the status > jobs and start at the top going left to right then down, WAR is 1, PUP is 18. Disclaimer: Using !statcheck should not be used for personal benefit, it is strictly to be used for appropriate testing related purposes. |
+| Move through walls | `!wallhack` | This will remove collision with ALL obstacles/terrain. Enter command a second time to disable |
+| Debug mode (lets you enter any battlefield fight without prerequisites | `!debugmode` | This is useful for testing BCNM/KSNM/ISNM/Quest/Mission fights at different battlefield entrances without having to have the required quest/mission progress or item like cloud evoker, BCNM orbs, etc. |
 
 
 
