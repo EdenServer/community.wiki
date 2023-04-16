@@ -1,8 +1,6 @@
 # This wiki is a work in progress. Please disregard it’s contents for now.
 
-[**Rules and etiquette**](https://github.com/EdenServer/community/wiki/Testing-server-rules-and-etiquette)
-
-_Make sure to read up on the rules for using the testing server. Most of this is formalizing common courtesy and common sense._
+The intent of test server is to test things to report as bugs or to test active tickets for items being implemented. We expect some degree of people testing out their own things, but players who do not put in bug reports or engage with testing and are consistently on test will likely be blocked from entry if it is determined that they are using the test server for their own personal gain and not for the benefit of all.
 
 ***
 
