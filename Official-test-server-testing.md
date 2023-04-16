@@ -1,4 +1,4 @@
-# This wiki is a work in progress. Please disregard it’s contents for now.
+# This wiki is a work in progress. Please disregard its contents for now.
 
 The intent of test server is to test things to report as bugs or to test active tickets for items being implemented. We expect some degree of people testing out their own things, but players who do not put in bug reports or engage with testing and are consistently on test will likely be blocked from entry if it is determined that they are using the test server for their own personal gain and not for the benefit of all.
 
