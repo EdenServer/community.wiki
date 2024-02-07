@@ -2,6 +2,7 @@ _Many thanks to Steam & Lilswitche for the original guide._
 
 # Table of contents
 
+### [Connecting](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#connecting)
 ### [GM commands](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#gm-commands-1)
 1. [Getting started](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#1-getting-started)
 2. [The basics](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-%E2%80%9CCheat%E2%80%9D-sheet#2-the-basics)
@@ -17,6 +18,12 @@ _Many thanks to Steam & Lilswitche for the original guide._
 ### [Other](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#other-1)
 12. [Problems getting on test server](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#12-problems-getting-on-test-server)
 13. [Links to all DSP IDs](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#13-links-to-all-dsp-ids)
+
+## Connecting
+
+1. Create a new Ashita config for testing only. Set the server to “play.nodgio.com”.
+2. Connect to the server and create a character. When loggingg in you’ll see “downloading data” and it won’t finish loading. This is normal. See the link on authorizing your computer.
+3. Authorize your computer to access the test server. [Instructions](https://github.com/EdenServer/testserver-auth)
 
 ## GM COMMANDS
 
