@@ -2,7 +2,7 @@ _Many thanks to Steam & Lilswitche for the original guide._
 
 # Table of contents
 
-### [Connecting to the test server](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#connecting-1)
+### [Connecting to the test server](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#connecting)
 ### [GM commands](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#gm-commands-1)
 1. [Getting started](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-“Cheat”-sheet#1-getting-started)
 2. [The basics](https://github.com/EdenServer/community/wiki/Eden-FFXI-test-server-easy-access-%E2%80%9CCheat%E2%80%9D-sheet#2-the-basics)
